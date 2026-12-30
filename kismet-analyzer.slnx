@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="kismet-analyzer/kismet-analyzer.csproj" />
+  <Project Path="UAssetAPI/UAssetAPI/UAssetAPI.csproj" Id="178417ec-1177-413e-be85-c83aecd64279" />
+</Solution>
