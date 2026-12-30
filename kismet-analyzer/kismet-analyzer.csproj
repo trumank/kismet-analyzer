@@ -7,22 +7,18 @@
     <Nullable>enable</Nullable>
     <GenerateProgramFile>false</GenerateProgramFile>
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <Platforms>AnyCPU</Platforms>
   </PropertyGroup>
   <ItemGroup>
-    <ProjectReference Include="UAssetAPI/UAssetAPI/UAssetAPI.csproj" />
-  </ItemGroup>
-  <ItemGroup>
-    <Compile Remove="UAssetAPI\**" />
-    <Compile Remove="svg-viewer\**" />
-    <Content Include="UAssetAPI\**" />
+    <ProjectReference Include="../UAssetAPI/UAssetAPI/UAssetAPI.csproj" />
   </ItemGroup>
   <Target Name="SetSourceRevisionId" BeforeTargets="InitializeSourceControlInformation">
     <Exec Command="git describe --long --always --dirty --exclude=* --abbrev=8" ConsoleToMSBuild="True" IgnoreExitCode="False">
-      <Output PropertyName="SourceRevisionId" TaskParameter="ConsoleOutput"/>
+      <Output PropertyName="SourceRevisionId" TaskParameter="ConsoleOutput" />
     </Exec>
   </Target>
   <ItemGroup>
-    <EmbeddedResource Include="svg-viewer\index.html" />
+    <EmbeddedResource Include="../svg-viewer\index.html" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="Goblinfactory.Konsole" Version="6.2.2" />
